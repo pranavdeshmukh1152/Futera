@@ -12,7 +12,7 @@ application we implemented Online Course Teaching-Learning with Assignment Submi
 
 ## DATABASE STRUCTURE
 <p align="center">
-<img src="https://github.com/pranavdeshmukh1152/Futera-Learning-Application/blob/main/Images/ER%20Diagram.png" width="700" height="480">
+<img src="https://github.com/pranavdeshmukh1152/Futera/blob/main/Images/ER%20Diagram.png" width="700" height="480">
 </p>
 
 ## FUNCTIONALITY
